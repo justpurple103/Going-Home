@@ -1,0 +1,22 @@
+{
+  "title": "Going Home",
+  "description": "1",
+  "artist": " Najsigt",
+  "author": " Najsigt",
+  "cover": "https://us-a.tapas.io/sa/d6/6f54ce79-d4a7-494c-8289-3f13cda31def_z.png",
+  "chapters": {
+    "1": {
+      "title": "1",
+      "volume": "1",
+      "last_updated": "1780501057",
+      "groups": {
+        "": [
+          "https://tapas.io/episode/1160956",
+          "https://tapas.io/episode/1166138",
+          "https://tapas.io/episode/1169504",
+          "https://tapas.io/episode/1172320"
+        ]
+      }
+    }
+  }
+}
